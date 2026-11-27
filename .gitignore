@@ -173,3 +173,37 @@ cython_debug/
 *.blg
 *.out
 
+
+# ---- Common ignores (added 2026-11-27) ----
+# macOS
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+# Editors and IDEs
+\#*#
+*.swp
+*.swo
+.vscode/
+*.sublime-project
+*.sublime-workspace
+# Office lock files
+~$*
+# Python
+.venv/
+.ruff_cache/
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+# LaTeX build files
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
